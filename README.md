@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.discordapp.net/attachments/1279468101766877277/1291840474268831868/attachment.gif?ex=6aec2c72&is=6aeadaf2&hm=4026aaf5a40cd9eee7b009ff19f7f4854125a4a74bfc549d900ad801c5d83194&=" width="320">
+  <img src="https://media.discordapp.net/attachments/1279468101766877277/1291840474268831868/attachment.gif?ex=6b0a7ef2&is=6b092d72&hm=689e32d4f2b63a4e6490955281bfff8fc0dcab4ed110d8b32ad5b67e84ade814" width="320">
 </p>
 
 <p align="center">
